@@ -69,3 +69,5 @@ body[data-v=home] #hd{position:absolute}#land,#app{position:relative;z-index:1}#
 .ruler span{bottom:66px;background:var(--bg);padding:2px 12px;border-radius:8px}
 .mirror b{flex:none}
 @media(max-width:899px){.mirror b,.sixty b{font-size:60px}#pins a.nx{width:36px;height:36px;margin:-36px 0 0 -18px;font-size:16px}}
+.tels{display:grid;justify-items:start;gap:6px;margin-top:18px}.tel{margin-top:0;font-size:clamp(34px,3.9vw,60px);line-height:1.25}.tel span{display:block;font-size:19px;font-weight:700;color:var(--mut);line-height:1.5}
+@media(max-width:899px){.tels{gap:2px;margin-top:10px}.tel{font-size:clamp(32px,9.4vw,56px)}.tel span{font-size:17px}}
